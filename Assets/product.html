@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Product Page</title>
+    <!-- css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+ <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" integrity="sha512-PgQMlq+nqFLV4ylk1gwUOgm6CtIIXkKwaIHp/PAIWHzig/lKZSEGKEysh0TCVbHJXCLN7WetD8TFecIky75ZfQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="homepg" id="HOME">
+        <div class="F-nav">
+            <div class="icon">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="address">
+                <span><i class="fas fa-envelope"></i>jarrarhaider26@gmail.com</span>
+            </div>
+        </div>
+        <div class="navbar">
+            <div class="logo">Esperinza wear</div>
+        <nav class="navbar-items h-class">
+            <ul class="nav v-class">
+                <li><a href="index.html#HOME">HOME</a></li>
+                <li><a href="#index.html#ABOUT">ABOUT</a></li>
+                <li><a href="index.html#SERVICES">SERVICES</a></li>
+                <li><a href="index.html#PRODUCTS">PRODUCTS</a></li>
+                <li><a href="index.html#CONTACT">CONTACT</a></li>
+            </ul>
+            <button class="btn">Explore</button>
+        </nav>
+        <div class="burger">&#9776</div>
+        </div>
+        </section>
+
+
+
+    <!-- product section -->
+    <section class="product-container">
+        <!-- left side -->
+        <div class="img-card">
+            <img src="img/image-1.png" alt="" id="featured-image">
+            <!-- small img -->
+            <div class="small-Card">
+                <img src="img/image-1.png" alt="" class="small-Img">
+                <img src="img/small-img-2.png" alt="" class="small-Img">
+                <img src="img/small-img-3.png" alt="" class="small-Img">
+                <img src="img/image-1.png" alt="" class="small-Img">
+            </div>
+        </div>
+        <!-- Right side -->
+        <div class="product-info">
+            <h3>LEVI'S® WOMEN'S XL TRUCKER JACKET</h3>
+            <h5>Price: $140 <del>$170</del></h5>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa accusantium, aspernatur provident beatae corporis veniam atque facilis, consequuntur assumenda, vitae dignissimos iste exercitationem dolor eveniet alias eos ullam nesciunt voluptatum.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore accusamus natus dolorum. Quaerat nulla quod doloremque, officia quis provident amet adipisci unde esse iure delectus, maxime inventore optio fuga nisi?</p>
+
+            <div class="sizes">
+                <p>Size:</p>
+                <select name="Size" id="size" class="size-option">
+                    <option value="xxl">XXL</option>
+                    <option value="xl">XL</option>
+                    <option value="medium">Medium</option>
+                    <option value="small">Small</option>
+                </select>
+            </div>
+
+            <div class="quantity">
+                <input type="number" value="1" min="1">
+                <button type="button" class="btn btn-success" data-toggle="modal" data-target="#cartModal">
+                    Add to cart
+                  </button>  
+            </div>
+
+            <div>
+                <p>Delivery:</p>
+                <p>Free standard shipping on orders over $35 before tax, plus free returns.</p>
+                <div class="delivery">
+                    <p>TYPE</p> <p>HOW LONG</p> <p>HOW MUCH</p>
+                </div>
+                <hr>
+                <div class="delivery">
+                    <p>Standard delivery</p> 
+                    <p>1-4 business days</p> 
+                    <p>$4.50</p>
+                </div>
+                <hr>
+                <div class="delivery">
+                    <p>Express delivery</p> 
+                    <p>1 business day</p> 
+                    <p>$10.00</p>
+                </div>
+                <hr>
+                <div class="delivery">
+                    <p>Pick up in store</p> 
+                    <p>1-3 business days</p> 
+                    <p>Free</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+          <div class="modal-content">
+            <div class="modal-header border-bottom-0">
+              <h5 class="modal-title" id="exampleModalLabel">
+                Your Shopping Cart
+              </h5>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+            <div class="modal-body">
+              <table class="table table-image">
+                <thead>
+                  <tr>
+                    <th scope="col"></th>
+                    <th scope="col">Product</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Qty</th>
+                    <th scope="col">Total</th>
+                    <th scope="col">Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="w-25">
+                      <img src="https://s3.eu-central-1.amazonaws.com/bootstrapbaymisc/blog/24_days_bootstrap/vans.png" class="img-fluid img-thumbnail" alt="Sheep">
+                    </td>
+                    <td>Vans Sk8-Hi MTE Shoes</td>
+                    <td>89$</td>
+                    <td class="qty"><input type="text" class="form-control" id="input1" value="2"></td>
+                    <td>178$</td>
+                    <td>
+                      <a href="#" class="btn btn-danger btn-sm">
+                        <i class="fa fa-times"></i>
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table> 
+              <div class="d-flex justify-content-end">
+                <h5>Total: <span class="price text-success">89$</span></h5>
+              </div>
+            </div>
+            <div class="modal-footer border-top-0 d-flex justify-content-between">
+              <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+              <button type="button" class="btn btn-success">Checkout</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    <footer>copyright @ 2024 created by Muhammad Jarrar Haider</footer>
+    <!-- script tags -->
+    <script src="js/cart.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

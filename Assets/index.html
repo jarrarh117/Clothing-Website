@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E commerce web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+ <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" integrity="sha512-PgQMlq+nqFLV4ylk1gwUOgm6CtIIXkKwaIHp/PAIWHzig/lKZSEGKEysh0TCVbHJXCLN7WetD8TFecIky75ZfQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+   <section class="homepg" id="HOME">
+    <div class="F-nav">
+        <div class="icon">
+            <i class="fab fa-facebook" ></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-whatsapp"></i>
+        </div>
+        <div class="address" >
+            <span><i class="fas fa-envelope" ></i> jarrarhaider26@gmail.com</span>
+        </div>
+    </div>
+    <div class="navbar1">
+        <div class="logo">Esperinza wear</div>
+    <nav class="navbar-items h-class">
+        <ul class="nav v-class">
+            <li><a href="#HOME">HOME</a></li>
+            <li><a href="#ABOUT">ABOUT</a></li>
+            <li><a href="#SERVICES">SERVICES</a></li>
+            <li><a href="#PRODUCTS">PRODUCTS</a></li>
+            <li><a href="#CONTACT">CONTACT</a></li>
+            <li>
+                <button type="button" class="btn btn-success"  data-toggle="modal" data-target="#cartModal">
+                    <i class="fas fa-shopping-cart"></i> Cart
+                </button>
+            </li>
+            <li>
+                <button type="button" class="btn btn-success" id="profileBtn">
+                    <i class="fas fa-user"></i> Profile
+                </button>
+            </li>
+        </ul>
+    </nav>
+    <div class="burger">&#9776</div>
+    </div>
+    <div class="row">
+        <div class="content">
+            <p>Online store</p>
+            <h1><span>Present your </span>Product <br> to millions</h1>
+        </div>
+    </div>
+   </section> 
+   <div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header border-bottom-0">
+          <h5 class="modal-title" id="exampleModalLabel">
+            Your Shopping Cart
+          </h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <table class="table table-image">
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">Product</th>
+                <th scope="col">Price</th>
+                <th scope="col">Qty</th>
+                <th scope="col">Total</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="w-25">
+                  <img src="https://s3.eu-central-1.amazonaws.com/bootstrapbaymisc/blog/24_days_bootstrap/vans.png" class="img-fluid img-thumbnail" alt="Sheep">
+                </td>
+                <td>Vans Sk8-Hi MTE Shoes</td>
+                <td>89$</td>
+                <td class="qty"><input type="text" class="form-control" id="input1" value="2"></td>
+                <td>178$</td>
+                <td>
+                  <a href="#" class="btn btn-danger btn-sm">
+                    <i class="fa fa-times"></i>
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table> 
+          <div class="d-flex justify-content-end">
+            <h5>Total: <span class="price text-success">89$</span></h5>
+          </div>
+        </div>
+        <div class="modal-footer border-top-0 d-flex justify-content-between">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-success">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+   <!--____________________about ________________-->
+
+<section class="sec" id="ABOUT">
+    <h3>100% customer satisfaction</h3>
+    <h1 class="heading">we provide best customer <br>experience</h1>
+    <div class="boxes">
+        <div class="box">
+            <i class="fas fa-truck-pickup"></i>
+            <h1>free shipping</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        </div>
+        <div class="box">
+            <i class="fas fa-money-bill"></i>
+            <h1>money gurantee</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        </div>
+        <div class="box">
+            <i class="fas fa-user-clock"></i>
+            <h1>24 / 7 support</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        </div>
+        <div class="box">
+            <i class="fas fa-wallet"></i>
+            <h1>flexible payment</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        </div>
+    </div>
+</section>
+ <!--____________________services ________________-->
+<section class="sec service" id="SERVICES">
+    <div class="boxes ser_box">
+        <div class="box1 left">
+            <div class="text">
+                <h2>250 + products</h2>
+                <h1>women</h1>
+                <p>Officia veniam magna fugiat sint non labore cupidatat quis culpa excepteur deserunt do veniam officia. Sit veniam duis mollit est irure et. Occaecat mollit aliqua reprehenderit elit in cupidatat pariatur.</p>
+                <h4>Dresses</h4>
+                <h4>T-shirt Wear</h4>
+                <h4>jeans</h4>
+                <h4>jackets & coats</h4>
+                <h4>maxi and gown</h4>
+            </div>
+<div class="left_img">
+    <img src="pic7.png" alt="">
+</div>
+        </div>
+        <div class="right">
+            <div class="box1">
+                <div class="text">
+                    <h2>150 + products</h2>
+                    <h1>men</h1>
+                    <h4>Dresses</h4>
+                    <h4>T-shirt wear</h4>
+                    <h4>jeans</h4>
+                </div>
+                <div class="img">
+                    <img src="pic5.png" alt="">
+                </div>
+            </div>
+            <div class="box1">
+                <div class="text">
+                    <h2>150 + products</h2>
+                    <h1>accessories</h1>
+                    <h4>bags</h4>
+                    <h4>glasses</h4>
+                    <h4>watches</h4>
+                </div>
+                <div class="img">
+                    <img src="pic6.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ <!--____________________services ________________-->
+ <section class="sec" id="PRODUCTS">
+    <h3>products</h3>
+    <h1 class="heading">our top seller products</h1>
+    <div class="items"  id="WOMEN">
+        <li><a href="#SERVICES">All</a></li>
+        <li><a href="#WOMEN">women</a></li>
+        <li><a href="#ACCESSORIES">accessories</a></li>
+        <li><a href="#MEN">men</a></li>
+    </div>
+   
+    <div class="row_1" >
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>Stylish top</h1>
+            <p>$44</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>single print top</h1>
+            <p>$50</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>shirt</h1>
+            <p>$24</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>maxi</h1>
+            <p>$54</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>top</h1>
+            <p>$34</p>
+        </div>
+    </div>
+    <!--____________________accessories ________________-->
+    <h1 class="heading" id="ACCESSORIES">15% <span>off</span><br>on accessories</h1>
+    <div class="row_1">
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>cross shoulder bag</h1>
+            <p>$10</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>glasses</h1>
+            <p>$8</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>small bag</h1>
+            <p>$10</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>hair band</h1>
+            <p>$5</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>shoulder bag</h1>
+            <p>$15</p>
+        </div>
+    </div>
+    <!--new arrival men list-->
+    <h1 class="heading"  id="MEN">new arrival <br>men's <span>collection</span></h1>
+    <div class="row_1">
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>formal</h1>
+            <p>$10</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>suit</h1>
+            <p>$85</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>coat</h1>
+            <p>$15</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>dress shirt</h1>
+            <p>$29</p>
+        </div>
+        <div class="box2" onclick="navig('product.html')">
+            <div class="icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <img src="pic5.png" alt="">
+            <h1>jacket</h1>
+            <p>$15</p>
+        </div>
+    </div>
+ </section>
+ <!-- ________________contact -->
+  <section class="contact" id="CONTACT">
+    <h3>let's chat</h3>
+    <h1 class="heading">contact us</h1>
+    <div class="contact_box">
+        <input type="text" name="text" placeholder="name">
+        <input type="email" name="email" placeholder="email">
+        <input type="number" name="number" placeholder="number">
+        <input type="address" name="address" placeholder="address">
+        <textarea name="text" cols="14" rows="7" placeholder="text" id=""></textarea>
+<button class="btn btn2">send message</button>
+    </div>
+  </section>
+  <footer>copyright @ 2024 created by Jarrar Haider</footer>
+<script src="index.js"></script>
+<div class="profile-overlay" id="profileOverlay">
+    <div class="profile-content">
+        <div class="profile-header">
+            <h2>User Profile</h2>
+            <button class="close-profile" id="closeProfile">&times;</button>
+        </div>
+        <div class="profile-body">
+            <div class="profile-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="profile-info">
+                <div class="info-group">
+                    <label>Name:</label>
+                    <span id="userName">John Doe</span>
+                </div>
+                <div class="info-group">
+                    <label>Email:</label>
+                    <span id="userEmail">john@example.com</span>
+                </div>
+                <div class="info-group">
+                    <label>Phone:</label>
+                    <span id="userPhone">+1 234 567 890</span>
+                </div>
+                <div class="info-group">
+                    <label>Address:</label>
+                    <span id="userAddress">123 Street, City, Country</span>
+                </div>
+            </div>
+            <button class="btn btn-danger logout-btn" id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
